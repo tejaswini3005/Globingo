@@ -1,0 +1,270 @@
+/* ------------------ Base Reset ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ------------------ Signup Wrapper ------------------ */
+.signup-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #e6f0ff, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ------------------ Card Container ------------------ */
+.signup-card {
+  background-color: #ffffff;
+  border-radius: 18px;
+  display: flex;
+  max-width: 960px;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* ------------------ Left Branding Section ------------------ */
+.signup-left {
+  flex: 1;
+  background: linear-gradient(135deg, #2b2e81, #4f3cbb);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 30px;
+}
+
+.signup-left-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.signup-logo-link {
+  background-color: #ffffff;
+  color: #2b2e81;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.signup-logo-link:hover {
+  background-color: #dbe4ff;
+  color: #1a1a7a;
+}
+
+/* ------------------ Right Form Section ------------------ */
+.signup-right {
+  flex: 1;
+  padding: 50px 40px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signup-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #2b2e81;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 600;
+  color: #2b2e81;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.form-input,
+.password-input {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #c3d4ff;
+  border-radius: 8px;
+  background: #f8faff;
+  font-size: 1rem;
+  color: #333;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus,
+.password-input:focus {
+  background: #fff;
+  border-color: #4f3cbb;
+  box-shadow: 0 0 0 3px rgba(79, 60, 187, 0.25);
+  outline: none;
+  color: #2b2e81;
+}
+
+.form-input::placeholder {
+  color: #a0aacc;
+}
+
+.input-error {
+  border: 1px solid #ff6b6b !important;
+  box-shadow: 0 0 0 2px rgba(255, 107, 107, 0.2);
+}
+
+.error-msg {
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+/* ------------------ Password Toggle ------------------ */
+.password-input-wrapper {
+  position: relative;
+}
+
+.toggle-password-btn {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #2b2e81;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-password-btn:hover {
+  background: #4f3cbb;
+}
+
+/* ------------------ Submit Button ------------------ */
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2b2e81, #4f3cbb);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(79, 60, 187, 0.3);
+  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(135deg, #1a1a7a, #3e30a3);
+  transform: translateY(-2px);
+}
+
+.signup-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ------------------ Redirect ------------------ */
+.login-prompt {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.auth-link {
+  color: #2b2e81;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #4f3cbb;
+}
+
+/* ------------------ Animations ------------------ */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 1024px) {
+  .signup-card {
+    flex-direction: column;
+    border-radius: 14px;
+  }
+
+  .signup-left,
+  .signup-right {
+    padding: 30px 25px;
+    text-align: center;
+  }
+
+  .signup-left-title {
+    font-size: 2.2rem;
+  }
+
+  .signup-title {
+    font-size: 2rem;
+  }
+
+  .signup-btn {
+    width: 100%;
+  }
+}
+.signup-card {
+  margin-top: 70px; /* 👈 Add this */
+  /* existing styles */
+}
+
+
+@media (max-width: 480px) {
+  .signup-wrapper {
+    padding: 20px 10px;
+  }
+
+  .signup-left-title {
+    font-size: 1.9rem;
+  }
+
+  .signup-title {
+    font-size: 1.7rem;
+  }
+
+  .form-input,
+  .password-input {
+    padding: 12px 14px;
+  }
+
+  .toggle-password-btn {
+    font-size: 0.8rem;
+    right: 10px;
+  }
+}

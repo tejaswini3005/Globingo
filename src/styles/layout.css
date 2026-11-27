@@ -1,0 +1,58 @@
+.dashboard {
+  display: flex;
+  flex-direction: row;
+}
+
+.fixed-toggle-button {
+  position: fixed;
+  top: 80px; /* Below navbar */
+  left: 15px;
+  z-index: 1200;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.fixed-toggle-button:hover {
+  background-color: #0056b3;
+}
+
+.dashboard-content {
+  margin-top: 70px; /* Account for navbar */
+  margin-left: 70px; /* Account for sidebar */
+  padding: 20px;
+  width: calc(100% - 70px);
+  transition: margin-left 0.3s ease, width 0.3s ease;
+  min-height: calc(100vh - 70px); /* Full height minus navbar */
+  background-color: #f4f8fb; /* Optional: page background */
+}
+
+/* When sidebar is collapsed */
+.dashboard-content.full-width {
+  margin-left: 0;
+  width: 100%;
+}
+
+/* Optional: responsive layout on small devices */
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .dashboard-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 16px;
+  }
+
+  .fixed-toggle-button {
+    top: 75px;
+    left: 10px;
+  }
+}

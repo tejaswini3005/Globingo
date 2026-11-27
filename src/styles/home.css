@@ -1,0 +1,304 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5;
+  scroll-behavior: smooth;
+}
+
+/* Home Container */
+.home {
+  min-height: 100vh;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #f4f8ff 0%, #e0f2ff 100%);
+  animation: fadeIn 1s ease-in-out;
+  color: #333;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  width: 100%;
+  padding: 40px 20px;
+  gap: 40px;
+  margin-bottom: 80px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 50, 100, 0.08);
+}
+
+@media (min-width: 992px) {
+  .hero-section {
+    flex-direction: row;
+    padding: 60px 50px;
+  }
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 600px;
+}
+
+@media (min-width: 992px) {
+  .hero-content {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+.home-title {
+  font-size: 56px;
+  font-weight: 900;
+  margin-bottom: 20px;
+  color: #0a2342;
+  animation: slideInDown 0.8s ease-out;
+  text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.home-title span {
+  color: #007bff;
+  text-shadow: 2px 4px 8px rgba(0, 123, 255, 0.25);
+}
+
+.home-subtitle {
+  font-size: 22px;
+  color: #495867;
+  margin-bottom: 40px;
+  animation: fadeInUp 1s ease-out;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* CTA Button */
+.cta-button {
+  background: linear-gradient(45deg, #007bff, #00bfff);
+  color: white;
+  padding: 16px 32px;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  animation: scaleIn 1.2s ease-out;
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.4s ease, height 0.4s ease;
+  z-index: -1;
+}
+
+.cta-button:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.cta-button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 123, 255, 0.4);
+}
+
+/* Hero Image */
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  min-height: 250px;
+}
+
+.hero-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.5s ease-out;
+  animation: zoomIn 1.2s ease-out;
+}
+
+.hero-image:hover {
+  transform: scale(1.05);
+}
+
+/* Features Section */
+.features-section {
+  width: 100%;
+  max-width: 1200px;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 50, 100, 0.08);
+  text-align: center;
+}
+
+.features-heading {
+  font-size: 38px;
+  font-weight: 800;
+  color: #0a2342;
+  margin-bottom: 50px;
+  animation: fadeInUp 1s ease-out;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Updated Feature Card Styles */
+.feature-card {
+  background-color: #fefeff;
+  border-radius: 16px;
+  padding: 30px 25px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  z-index: 1;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.feature-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #00c6ff, #007bff);
+  transform: scale(0);
+  transition: transform 0.4s ease-in-out;
+  z-index: -1;
+  border-radius: 16px;
+}
+
+.feature-card:hover::before {
+  transform: scale(1);
+}
+
+.feature-card:hover {
+  color: white;
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 123, 255, 0.2);
+}
+
+.feature-card:hover h3,
+.feature-card:hover p,
+.feature-card:hover .feature-icon {
+  color: white;
+}
+
+.feature-icon {
+  color: #007bff;
+  margin-bottom: 20px;
+  font-size: 36px;
+  animation: float 3s ease-in-out infinite;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+  transform: rotate(5deg) scale(1.2);
+}
+
+.feature-card h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0a2342;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.feature-card p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
+  transition: color 0.3s;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInDown {
+  from { transform: translateY(-40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .home-title { font-size: 48px; }
+  .home-subtitle { font-size: 20px; }
+  .features-heading { font-size: 32px; }
+  .hero-section { padding: 30px 15px; margin-bottom: 60px; }
+  .features-section { padding: 40px 15px; }
+}
+
+@media (max-width: 767px) {
+  .home-title { font-size: 38px; }
+  .home-subtitle { font-size: 18px; }
+  .cta-button { font-size: 18px; padding: 14px 28px; }
+  .features-heading { font-size: 28px; }
+  .feature-card { width: 90%; }
+}
+
+@media (max-width: 480px) {
+  .home-title { font-size: 32px; }
+  .home-subtitle { font-size: 16px; }
+  .cta-button { font-size: 16px; padding: 12px 24px; }
+  .home { padding: 60px 10px; }
+  .hero-section { padding: 20px 10px; }
+  .features-section { padding: 30px 10px; }
+  .feature-card { width: 100%; }
+}

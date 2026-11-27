@@ -1,0 +1,296 @@
+/* General Body and Font Styles */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5; /* Light background for consistency */
+}
+
+/* Main About Page Container */
+.about-page {
+  padding: 80px 24px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8faff 0%, #eef7fa 100%); /* Soft white to light blue gradient */
+  animation: fadeIn 1s ease-in-out;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Hero Header Section */
+.about-hero-section {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 40px 20px;
+  max-width: 900px;
+  width: 100%;
+  animation: slideDown 0.8s ease-out forwards;
+}
+
+.about-title {
+  font-size: 52px;
+  font-weight: 900;
+  color: #0a2342;
+  margin-bottom: 15px;
+  text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1);
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.about-title span {
+  color: #007bff;
+  text-shadow: 2px 4px 8px rgba(0, 123, 255, 0.25);
+}
+
+.about-subtitle {
+  font-size: 24px;
+  color: #495867;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Mission & Vision Section */
+.mission-vision-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 80px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.mission-card,
+.vision-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 50, 100, 0.08);
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 450px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid transparent; /* Initial subtle border */
+}
+
+.mission-card:hover,
+.vision-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 15px 40px rgba(0, 123, 255, 0.15);
+  border-color: rgba(0, 123, 255, 0.3); /* Blue border on hover */
+}
+
+.mission-icon,
+.vision-icon {
+  color: #007bff;
+  margin-bottom: 20px;
+  animation: rotateIn 1s ease-out forwards; /* Icon specific animation */
+}
+
+.mission-card h3,
+.vision-card h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0a2342;
+  margin-bottom: 15px;
+}
+
+.mission-card p,
+.vision-card p {
+  color: #555555;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Key Features Section */
+.about-features-section {
+  width: 100%;
+  max-width: 1200px;
+  padding: 60px 20px;
+  background-color: #fefeff; /* Slightly off-white for contrast */
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 50, 100, 0.08);
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.features-heading {
+  font-size: 38px;
+  font-weight: 800;
+  color: #0a2342;
+  margin-bottom: 50px;
+  animation: fadeInUp 1s ease-out forwards;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.feature-item {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.feature-item:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.1);
+  border-color: rgba(0, 123, 255, 0.2);
+}
+
+.feature-item .feature-icon {
+  color: #007bff;
+  margin-bottom: 15px;
+  animation: zoomIn 0.8s ease-out forwards;
+}
+
+.feature-item h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0a2342;
+  margin-bottom: 10px;
+}
+
+.feature-item p {
+  color: #555555;
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+/* Concluding Paragraph Section */
+.about-conclusion-section {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+  font-size: 18px;
+  color: #495867;
+  line-height: 1.8;
+  padding: 20px;
+  animation: fadeIn 1.2s ease-out forwards;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes rotateIn {
+  from { transform: rotateY(90deg) scale(0.5); opacity: 0; }
+  to { transform: rotateY(0deg) scale(1); opacity: 1; }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+  .about-title {
+    font-size: 44px;
+  }
+  .about-subtitle {
+    font-size: 20px;
+  }
+  .mission-card,
+  .vision-card {
+    max-width: 400px;
+  }
+  .features-heading {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-page {
+    padding: 60px 15px;
+  }
+  .about-title {
+    font-size: 38px;
+  }
+  .about-subtitle {
+    font-size: 18px;
+  }
+  .mission-card,
+  .vision-card {
+    max-width: 90%; /* Occupy more width on smaller screens */
+    margin: 0 auto; /* Center cards */
+  }
+  .mission-card h3,
+  .vision-card h3 {
+    font-size: 24px;
+  }
+  .mission-card p,
+  .vision-card p {
+    font-size: 16px;
+  }
+  .about-features-section {
+    padding: 40px 15px;
+  }
+  .features-heading {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  .feature-item {
+    padding: 20px;
+  }
+  .feature-item h4 {
+    font-size: 18px;
+  }
+  .feature-item p {
+    font-size: 14.5px;
+  }
+  .about-conclusion-section {
+    font-size: 16px;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-title {
+    font-size: 32px;
+  }
+  .about-subtitle {
+    font-size: 16px;
+  }
+  .mission-card,
+  .vision-card {
+    padding: 25px 20px;
+  }
+  .mission-card h3,
+  .vision-card h3 {
+    font-size: 22px;
+  }
+  .features-heading {
+    font-size: 24px;
+  }
+}

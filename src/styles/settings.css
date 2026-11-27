@@ -1,0 +1,113 @@
+/* settings.css */
+
+.page-container {
+  max-width: 720px;
+  margin: 40px 0 40px 250px;
+  padding: 32px 24px;
+  background: linear-gradient(135deg, #f9f5ff, #fff0e5);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(142, 45, 226, 0.12);
+  color: #2d004d;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #8e2de2;
+  border-bottom: 2px solid #8e2de2;
+  padding-bottom: 12px;
+}
+
+.settings-options {
+  margin-top: 24px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(142, 45, 226, 0.08);
+}
+
+.settings-options label {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  margin: 12px 0;
+  color: #4d2c91;
+}
+
+.settings-options input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+.font-select {
+  margin-left: 12px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.socket-status {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.socket-status .live {
+  color: green;
+}
+
+.socket-status .offline {
+  color: red;
+}
+
+.logout-button {
+  margin-top: 24px;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.logout-button:hover {
+  background: linear-gradient(90deg, #0056b3, #0099e6);
+}
+
+.back-button-container {
+  margin-top: 24px;
+  margin-left: 250px;
+  margin-bottom: -16px;
+  width: fit-content;
+}
+
+.back-button {
+  background: transparent;
+  border: none;
+  color: #8e2de2;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 12px;
+  transition: color 0.3s ease;
+}
+
+.back-button:hover {
+  color: #5e1bcf;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    margin: 20px;
+  }
+  .back-button-container {
+    margin-left: 20px;
+  }
+}

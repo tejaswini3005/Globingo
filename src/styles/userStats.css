@@ -1,0 +1,125 @@
+.userstats-wrapper {
+  min-height: 100vh;
+  background: #f5f8ff;
+}
+
+.userstats-container {
+  display: flex;
+}
+
+.userstats-content {
+  flex-grow: 1;
+  padding: 80px 40px 40px 100px;
+  box-sizing: border-box;
+}
+
+.userstats-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: #007bff;
+}
+
+.stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.stats-card {
+  background: white;
+  border-radius: 18px;
+  padding: 30px 24px;
+  width: 280px;
+  text-align: center;
+  border: 1px solid #e3e8f0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  cursor: default;
+}
+
+.stats-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #00c6ff, #007bff);
+  transform: scale(0);
+  transition: transform 0.4s ease-in-out;
+  z-index: -1;
+  border-radius: 18px;
+}
+
+.stats-card:hover::before {
+  transform: scale(1);
+}
+
+.stats-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  color: white;
+}
+
+.stats-card:hover h3,
+.stats-card:hover p,
+.stats-card:hover .stats-icon {
+  color: white;
+}
+
+.stats-icon {
+  color: #007bff;
+  margin-bottom: 16px;
+  font-size: 32px;
+  transition: transform 0.3s ease;
+}
+
+.stats-card:hover .stats-icon {
+  transform: rotate(8deg) scale(1.2);
+}
+
+.stats-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.stats-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  transition: color 0.3s;
+}
+
+.userstats-chart-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e3e8f0;
+}
+
+.userstats-chart-section h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.dummy-chart {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px dashed #ccc;
+}
+.loading-msg, .error-msg {
+  font-size: 1.2rem;
+  text-align: center;
+  padding: 2rem;
+  color: #777;
+}
+.error-msg {
+  color: #d9534f;
+}

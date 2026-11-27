@@ -1,0 +1,181 @@
+/* Language Page – Final Enhanced Blue/White Themed UI */
+
+.page-container {
+  max-width: 720px;
+  margin: 60px auto;
+  padding: 48px 36px;
+  background: linear-gradient(to top left, #eef6ff, #ffffff);
+  border-radius: 24px;
+  box-shadow: 0 14px 48px rgba(0, 123, 255, 0.12);
+  animation: fadeIn 0.8s ease-out;
+  color: #0a2342;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: #2b2ed9;
+  border-bottom: 2px solid #2b37d9;
+  padding-bottom: 12px;
+  text-align: center;
+  animation: slideInDown 0.6s ease-out;
+}
+
+.page-container p {
+  font-size: 1.1rem;
+  color: #444;
+  text-align: center;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Language Selection Card */
+.language-selection {
+  margin-top: 16px;
+  background: linear-gradient(120deg, #e6f0ff, #f2f9ff);
+  padding: 32px 24px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 123, 255, 0.08);
+  animation: fadeInUp 0.9s ease-out;
+  border: 1px solid #cce5ff;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  max-width: 500px;
+}
+
+.language-selection:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 48px rgba(0, 123, 255, 0.12);
+}
+
+.language-selection label {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #0a2342;
+  display: block;
+}
+
+/* Custom Dropdown */
+.language-selection select {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 1rem;
+  background-color: #f0f7ff;
+  border: 2px solid #ccd6dd;
+  box-shadow: 0 3px 6px rgba(0, 123, 255, 0.05);
+  transition: all 0.3s ease;
+  color: #333;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg fill='%23007bff' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+}
+
+.language-selection select:focus {
+  outline: none;
+  border-color: #007bff;
+  background-color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+/* Save Button */
+button.btn-primary {
+  margin-top: 36px;
+  background: linear-gradient(90deg, #007bff, #00bfff);
+  border: none;
+  padding: 14px 36px;
+  border-radius: 14px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 123, 255, 0.35);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  animation: scaleIn 0.9s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+button.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.4s ease, height 0.4s ease;
+  z-index: -1;
+}
+
+button.btn-primary:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+button.btn-primary:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 14px 36px rgba(0, 123, 255, 0.4);
+}
+
+/* Confirmation Message */
+.message {
+  margin-top: 40px;
+  color: #28a745;
+  font-weight: 600;
+  text-align: center;
+  animation: fadeIn 0.5s ease-out;
+  font-size: 1.1rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideInDown {
+  from { transform: translateY(-40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-container {
+    margin: 24px;
+    padding: 24px;
+  }
+
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .language-selection {
+    padding: 24px;
+  }
+}
